@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Assignments | Kiran Adhikari</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .assignment-page-intro {
+            padding: 72px 0 28px;
+            text-align: center;
+        }
+        .assignment-page-intro .kicker {
+            justify-content: center;
+        }
+        .assignment-page-intro p:last-child {
+            max-width: 620px;
+            margin: 12px auto 0;
+            color: var(--muted);
+        }
+        .assignment-page-grid {
+            padding: 12px 0 90px;
+        }
+        .assignment-page-grid .assignment-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .assignment-page-grid .assignment-card {
+            min-height: 260px;
+        }
+        .back-home {
+            display: inline-flex;
+            margin-top: 22px;
+            color: var(--blue);
+            font-weight: 700;
+        }
+        @media (max-width: 760px) {
+            .assignment-page-grid .assignment-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 500px) {
+            .assignment-page-grid .assignment-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="index.html">Kiran Adhikari<span>.</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About</a>
+                <a class="active" href="Assignment.html">Assignments</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-shell assignment-page-intro">
+            <p class="kicker"><span class="kicker-line"></span> MY COURSEWORK</p>
+            <h1 class="section-intro" style="margin:0;color:var(--navy);font:800 clamp(2.2rem,4vw,3rem) 'Manrope',sans-serif;">My <span style="color:var(--blue-bright);">Assignments</span></h1>
+            <p>Choose a subject below to view the corresponding assignment PDF.</p>
+            <a class="back-home" href="index.html">← Back to Home</a>
+        </section>
+
+        <section class="section-shell assignment-page-grid">
+            <div class="assignment-grid">
+                <article class="assignment-card">
+                    <div class="card-top"><span class="card-index">01 / MODULE</span><span class="topic-symbol">FS</span></div>
+                    <p class="card-category">WEB DEVELOPMENT</p>
+                    <h3>Full Stack Development</h3>
+                    <p class="card-description">An overview of front-end, back-end and database development, and how these parts work together.</p>
+                    <a class="view-link" href="assignments/Full-Stack-Development.pdf" target="_blank" rel="noopener">View Assignment <span>↗</span></a>
+                </article>
+                <article class="assignment-card">
+                    <div class="card-top"><span class="card-index">02 / MODULE</span><span class="topic-symbol">H</span></div>
+                    <p class="card-category">WEB STRUCTURE</p>
+                    <h3>HTML</h3>
+                    <p class="card-description">Document structure, tags, attributes, images, hyperlinks, lists, tables and semantic HTML.</p>
+                    <a class="view-link" href="assignments/HTML.pdf" target="_blank" rel="noopener">View Assignment <span>↗</span></a>
+                </article>
+                <article class="assignment-card">
+                    <div class="card-top"><span class="card-index">03 / MODULE</span><span class="topic-symbol">C</span></div>
+                    <p class="card-category">WEB DESIGN</p>
+                    <h3>CSS</h3>
+                    <p class="card-description">Selectors, the box model, CSS types, common properties, layouts and responsive design.</p>
+                    <a class="view-link" href="assignments/CSS.pdf" target="_blank" rel="noopener">View Assignment <span>↗</span></a>
+                </article>
+                <article class="assignment-card">
+                    <div class="card-top"><span class="card-index">04 / MODULE</span><span class="topic-symbol">B</span></div>
+                    <p class="card-category">FRONT-END FRAMEWORK</p>
+                    <h3>Bootstrap</h3>
+                    <p class="card-description">Responsive grids, ready-made components, utility classes and practical forms.</p>
+                    <a class="view-link" href="assignments/Bootstrap.pdf" target="_blank" rel="noopener">View Assignment <span>↗</span></a>
+                </article>
+                <article class="assignment-card">
+                    <div class="card-top"><span class="card-index">05 / MODULE</span><span class="topic-symbol">JS</span></div>
+                    <p class="card-category">WEB INTERACTIVITY</p>
+                    <h3>JavaScript</h3>
+                    <p class="card-description">Interactive webpages, user actions, dynamic content and a practical simple calculator.</p>
+                    <a class="view-link" href="assignments/JavaScript.pdf" target="_blank" rel="noopener">View Assignment <span>↗</span></a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-bottom">All copyright reserved to Kiran Adhikari. © 2026</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
